@@ -10,7 +10,7 @@ slug: '2b-appendix-a-car-criteria'
 
 # Appendix A — Criteria for the Assessment of a Customer Account Review
 
-The **Customer Account Review (CAR)** applies to **listed** Specified Investment Products. The full four assessment routes, the qualification tables and the consequences of failing the CAR are set out once, in **[Appendix B of Part I](../chapter-1b-appendix-b-car-criteria/)**; this page states only what differs for a derivatives dealer.
+The **Customer Account Review (CAR)** applies to **listed** Specified Investment Products. The full four assessment routes, the qualification tables and the consequences of failing the CAR are set out once, in **[Appendix B of Part I](../1b-appendix-b-car-criteria/)**; this page states only what differs for a derivatives dealer.
 
 ## What differs in Part II
 

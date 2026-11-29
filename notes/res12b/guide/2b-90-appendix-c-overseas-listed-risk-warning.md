@@ -10,7 +10,7 @@ slug: '2b-appendix-c-overseas-listed-risk-warning'
 
 # Appendix C — Risk Warning Statement for Overseas-Listed Investment Products
 
-The prescribed warning, the definition of an overseas-listed investment product and the risks it must disclose are set out once, in **[Appendix D of Part I](../chapter-1b-appendix-d-overseas-listed-risk-warning/)**. This page states only what differs for a derivatives dealer.
+The prescribed warning, the definition of an overseas-listed investment product and the risks it must disclose are set out once, in **[Appendix D of Part I](../1b-appendix-d-overseas-listed-risk-warning/)**. This page states only what differs for a derivatives dealer.
 
 ## What differs in Part II
 

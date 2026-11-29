@@ -10,7 +10,7 @@ slug: '2b-appendix-d-excluded-investment-products'
 
 # Appendix D — Excluded Investment Products
 
-**Excluded Investment Products (EIPs)** fall outside the Specified Investment Product regime, so neither the CAR nor the CKA is required. The full list of categories in the Schedule to the Securities and Futures (Capital Markets Products) Regulations 2018 is reproduced in **[Appendix E of Part I](../chapter-1b-appendix-e-excluded-investment-products/)**. This page states only what a derivatives dealer needs beyond that list.
+**Excluded Investment Products (EIPs)** fall outside the Specified Investment Product regime, so neither the CAR nor the CKA is required. The full list of categories in the Schedule to the Securities and Futures (Capital Markets Products) Regulations 2018 is reproduced in **[Appendix E of Part I](../1b-appendix-e-excluded-investment-products/)**. This page states only what a derivatives dealer needs beyond that list.
 
 ## What differs in Part II
 

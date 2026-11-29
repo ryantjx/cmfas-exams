@@ -10,7 +10,7 @@ slug: '2b-appendix-e-suspicious-transaction-examples'
 
 # Appendix E — Examples of Suspicious Transactions
 
-The list of suspicious-transaction examples is reproduced once, in **[Appendix F of Part I](../chapter-1b-appendix-f-suspicious-transaction-examples/)**, from **Appendix B to the Guidelines to MAS Notice SFA04-N02**. This page states only the indicators that matter on a derivatives book.
+The list of suspicious-transaction examples is reproduced once, in **[Appendix F of Part I](../1b-appendix-f-suspicious-transaction-examples/)**, from **Appendix B to the Guidelines to MAS Notice SFA04-N02**. This page states only the indicators that matter on a derivatives book.
 
 ## What differs in Part II
 

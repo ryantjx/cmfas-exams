@@ -10,7 +10,7 @@ slug: '2b-appendix-b-cka-criteria'
 
 # Appendix B — Criteria for the Satisfaction of the Customer Knowledge Assessment
 
-The **Customer Knowledge Assessment (CKA)** applies to **unlisted** Specified Investment Products. The four assessment routes, the prescribed education subjects and the effect of failing the CKA are set out once, in **[Appendix C of Part I](../chapter-1b-appendix-c-cka-criteria/)**; this page states only what differs for a derivatives dealer.
+The **Customer Knowledge Assessment (CKA)** applies to **unlisted** Specified Investment Products. The four assessment routes, the prescribed education subjects and the effect of failing the CKA are set out once, in **[Appendix C of Part I](../1b-appendix-c-cka-criteria/)**; this page states only what differs for a derivatives dealer.
 
 ## What differs in Part II
 

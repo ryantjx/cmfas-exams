@@ -10,7 +10,7 @@ slug: '2b-appendix-g-essential-readings'
 
 # Appendix G — Essential Readings
 
-The Part I list of twenty instruments is reproduced in **[Appendix H of Part I](../chapter-1b-appendix-h-essential-readings/)**. This page adds the Part II sources and states how to read the list.
+The Part I list of twenty instruments is reproduced in **[Appendix H of Part I](../1b-appendix-h-essential-readings/)**. This page adds the Part II sources and states how to read the list.
 
 ## Part II additions
 
