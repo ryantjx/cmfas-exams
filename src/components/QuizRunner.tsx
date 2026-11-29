@@ -631,6 +631,7 @@ export default function QuizRunner({
                     type="button"
                     className={`quiz-nav-cell is-${state}${index === current ? ' is-current' : ''}`}
                     onClick={() => setCurrent(index)}
+                    aria-current={index === current ? 'step' : undefined}
                     aria-label={`Question ${index + 1}, ${state}`}
                   >
                     {index + 1}

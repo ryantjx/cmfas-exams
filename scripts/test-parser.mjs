@@ -56,6 +56,12 @@ for (const exam of EXAMS) {
     assert.equal(bad.length, 0, `${bad.length} bad stems, e.g. Q${bad[0]?.number}`);
   });
 
+  check('maintenance notes stay outside question stems', () => {
+    for (const question of questions) {
+      assert.doesNotMatch(question.stem, /<!--|npm run audit/, question.id);
+    }
+  });
+
   check('every question has at least one answer key', () => {
     const bad = questions.filter((q) => q.answerKeys.length === 0);
     assert.equal(bad.length, 0, `${bad.length} without a key, e.g. Q${bad[0]?.number}`);

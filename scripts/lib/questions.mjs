@@ -313,6 +313,7 @@ function scanBlocks(format, lines) {
     }
     if (DETAILS_CLOSE.test(line)) {
       inDetails = false;
+      current = null;
       continue;
     }
     if (inDetails) {
